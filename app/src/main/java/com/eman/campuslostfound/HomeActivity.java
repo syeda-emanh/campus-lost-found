@@ -51,11 +51,17 @@ public class HomeActivity extends AppCompatActivity {
         ibProfile.setOnClickListener(v -> openProfileScreen());
         cardProfile.setOnClickListener(v -> openProfileScreen());
 
-        cardReportLost.setOnClickListener(v -> showModuleToast(getString(R.string.module_report_lost)));
-        cardReportFound.setOnClickListener(v -> showModuleToast(getString(R.string.module_report_found)));
-        cardBrowse.setOnClickListener(v -> showModuleToast(getString(R.string.module_browse)));
+        cardBrowse.setOnClickListener(v -> openBrowseScreen());
+        cardReportLost.setOnClickListener(v -> openBrowseScreen());
+        cardReportFound.setOnClickListener(v -> openBrowseScreen());
+
         cardMyClaims.setOnClickListener(v -> showModuleToast(getString(R.string.module_my_claims)));
         cardCampusMap.setOnClickListener(v -> showModuleToast(getString(R.string.module_campus_map)));
+    }
+
+    private void openBrowseScreen() {
+        Intent intent = new Intent(HomeActivity.this, BrowseActivity.class);
+        startActivity(intent);
     }
 
     private void openProfileScreen() {

@@ -52,6 +52,12 @@
             android:name=".HomeActivity"
             android:exported="false" />
 
+        <!-- Browse Lost & Found Screen (Drawer, Tabs, Menus, SQLite) -->
+        <activity
+            android:name=".BrowseActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
         <!-- Profile Screen -->
         <activity
             android:name=".ProfileActivity"

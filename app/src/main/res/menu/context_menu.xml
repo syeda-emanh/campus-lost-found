@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/ctx_view_details"
+        android:icon="@drawable/ic_info"
+        android:title="View Details" />
+
+    <item
+        android:id="@+id/ctx_mark_claimed"
+        android:icon="@drawable/ic_check"
+        android:title="Mark as Claimed" />
+
+    <item
+        android:id="@+id/ctx_edit_item"
+        android:icon="@drawable/ic_edit"
+        android:title="Edit Report" />
+
+    <item
+        android:id="@+id/ctx_delete_item"
+        android:icon="@drawable/ic_delete"
+        android:title="Delete Report" />
+</menu>

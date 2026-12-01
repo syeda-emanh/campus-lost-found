@@ -13,9 +13,10 @@ import com.google.android.material.button.MaterialButton;
 public class ProfileActivity extends AppCompatActivity {
 
     private ImageButton btnBack;
-    private TextView tvProfileName, tvProfileEmail;
+    private TextView tvProfileName, tvProfileEmail, tvStatReported, tvStatFound;
     private MaterialButton btnLogout;
     private UserSessionManager sessionManager;
+    private LostFoundDbHelper dbHelper;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -23,6 +24,7 @@ public class ProfileActivity extends AppCompatActivity {
         setContentView(R.layout.activity_profile);
 
         sessionManager = new UserSessionManager(this);
+        dbHelper = new LostFoundDbHelper(this);
 
         initViews();
         loadUserData();
@@ -33,12 +35,21 @@ public class ProfileActivity extends AppCompatActivity {
         btnBack = findViewById(R.id.btn_back);
         tvProfileName = findViewById(R.id.tv_profile_name);
         tvProfileEmail = findViewById(R.id.tv_profile_email);
+        tvStatReported = findViewById(R.id.tv_stat_reported);
+        tvStatFound = findViewById(R.id.tv_stat_found);
         btnLogout = findViewById(R.id.btn_logout);
     }
 
     private void loadUserData() {
         tvProfileName.setText(sessionManager.getUserName());
         tvProfileEmail.setText(sessionManager.getUserEmail());
+
+        if (tvStatReported != null) {
+            tvStatReported.setText(String.valueOf(dbHelper.getReportedCount()));
+        }
+        if (tvStatFound != null) {
+            tvStatFound.setText(String.valueOf(dbHelper.getRecoveredCount()));
+        }
     }
 
     private void setupClickListeners() {

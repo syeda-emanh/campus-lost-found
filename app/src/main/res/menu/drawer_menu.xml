@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_logo"
+            android:title="Dashboard Home" />
+
+        <item
+            android:id="@+id/nav_browse"
+            android:icon="@drawable/ic_list"
+            android:title="Browse Lost &amp; Found" />
+
+        <item
+            android:id="@+id/nav_report_lost"
+            android:icon="@drawable/ic_search"
+            android:title="Report Lost Item" />
+
+        <item
+            android:id="@+id/nav_report_found"
+            android:icon="@drawable/ic_add"
+            android:title="Report Found Item" />
+
+        <item
+            android:id="@+id/nav_my_claims"
+            android:icon="@drawable/ic_claim"
+            android:title="My Claims" />
+
+        <item
+            android:id="@+id/nav_campus_map"
+            android:icon="@drawable/ic_map"
+            android:title="Campus Drop Points" />
+    </group>
+
+    <item android:title="Account">
+        <menu>
+            <item
+                android:id="@+id/nav_profile"
+                android:icon="@drawable/ic_person"
+                android:title="User Profile" />
+
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@drawable/ic_logout"
+                android:title="Sign Out" />
+        </menu>
+    </item>
+</menu>
